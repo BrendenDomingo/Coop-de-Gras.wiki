@@ -17,6 +17,10 @@ In GitHub, use the Issues tab to view, create, and track tasks for features and 
 ### Creating a Branch
 See [Branch naming and pull request approval process](https://github.com/BrendenDomingo/Coop-de-Gras/wiki/Welcome-(Developers)#branch-naming-and-pull-request-approval-process) below.
 
+## Workflow beyond development and GitHub
+
+For all other project-related work that does not explicitly involve development and/or code changes, [view the team Trello board](https://trello.com/b/4yxuBWi5/coop-de-gras).
+
 ## Getting started - development environment setup
 
 1. Download and install Unity 2021.3.17f1 and GitHub Desktop.
