@@ -8,6 +8,7 @@ In general, using GitHub will allow us to track what gets done when very accurat
 In GitHub, use the Issues tab to view, create, and track tasks for features and bugs. 
 
 [View Issues](https://github.com/BrendenDomingo/Coop-de-Gras/issues)
+
 [Create an Issue](https://github.com/BrendenDomingo/Coop-de-Gras/issues/new)
 
 * Add the proper Label to any new Issue you create (bug or enhancement)
