@@ -10,7 +10,7 @@ _Note: Never commit directly to main! Before you start making code changes, crea
 
 ### Branch names
 When creating a new branch, use the following naming format:
-**<USERNAME>/<ISSUE-TITLE>**
+**USERNAME/ISSUE-TITLE**
 _ex:Kharjai/main-menu-ui_
 
 This format allows us to find branches easily and associate them to developers by name quickly.
