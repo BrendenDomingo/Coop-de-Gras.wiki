@@ -1,6 +1,20 @@
 # Welcome to the Coop-de-Gras developer wiki!
 
+## GitHub workflow
+
+In general, using GitHub will allow us to track what gets done when very accurately. By adding a few extra steps to the workflow, we will add exponentially more quality to this project. Please follow these guidelines when working on Coop-de-Gras:
+
+### Creating an Issue
+In GitHub, use the Issues tab to view, create, and track tasks for features and bugs. 
+
+* Add the proper Label to any new Issue you create (bug or enhancement)
+* If you start to work on an Issue, assign it to yourself and create the branch from the issue (this will link your branch to that issue and make visibility of the workflow automagical!)
+
+### Creating a Branch
+See **Branch naming and pull request approval process** below.
+
 ## Getting started - development environment setup
+
 1. Download and install Unity 2021.3.17f1 and GitHub Desktop.
 2. Clone the repo and pull main
 _Note: Never commit directly to main! Before you start making code changes, create a branch from the Issue you are working._
