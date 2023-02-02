@@ -5,7 +5,7 @@
 In general, using GitHub will allow us to track what gets done when very accurately. By adding a few extra steps to the workflow, we will add exponentially more quality to this project. Please follow these guidelines when working on Coop-de-Gras:
 
 ### Creating an Issue
-In GitHub, use the Issues tab to view, create, and track tasks for features and bugs. 
+In GitHub, use the Issues tab to view, create, and track tasks for features and bugs.
 
 [View Issues](https://github.com/BrendenDomingo/Coop-de-Gras/issues)
 
@@ -16,6 +16,9 @@ In GitHub, use the Issues tab to view, create, and track tasks for features and 
 
 ### Creating a Branch
 See [Branch naming and pull request approval process](https://github.com/BrendenDomingo/Coop-de-Gras/wiki/Welcome-(Developers)#branch-naming-and-pull-request-approval-process) below.
+
+### Code Style
+When making code changes for Coop-de-Gras, please use **Visual Studio 2022: Community Edition** (Enterprise or Professional are also fine, but most will probably use the Community edition). This project contains a _.editorconfig_ file which will add compiler warnings and informational tips when you create code that does not conform to the standard style rules. Please resolve all **warnings** before committing. Informational suggestions are not required to resolve, but should be at least considered.
 
 ## Workflow beyond development and GitHub
 
