@@ -4,6 +4,11 @@
 
 In general, using GitHub will allow us to track what gets done when very accurately. By adding a few extra steps to the workflow, we will add exponentially more quality to this project. Please follow these guidelines when working on Coop-de-Gras:
 
+### Finding Work
+To contribute, first locate any open Issues in the repo. Unassigned Issues should always be prioritized before new work. This prevents the GitHub Issues list from overpopulating and becoming untenable. 
+
+If there are no Issues to work, then review the [Project Backlog](https://trello.com/b/4yxuBWi5/coop-de-gras) and create the appropriate Issues in GitHub to accomplish the Feature. Assign yourself to the Trello card and move it to In Progress.
+
 ### Creating an Issue
 In GitHub, use the Issues tab to view, create, and track tasks for features and bugs.
 
@@ -41,17 +46,19 @@ _ex:Kharjai/main-menu-ui_
 
 This format allows us to find branches easily and associate them to developers by name quickly.
 
-### Pull request process: Create
-After your code changes are complete, create a pull request into main (or whichever branch is appropriate). 
+It is also acceptable to use the automatically-generated branch names from the Issues page.
 
-* Add yourself as an Assignee
+### Pull request process: Create
+After your code changes are complete and the remote is updated, create a pull request into main (or whichever branch is appropriate). 
+
 * Add any other developer as a Reviewer
 
 ### Pull request process: Review
 If you are assigned as a Reviewer on a pull request, read through the code changes and understand them before approving.
 
 * Add comments with questions or suggestions for the PR creator to address
+* *Any* suggestions that require updating the code requires that you *DO NOT* approve the pull request. Request that the author make changes before merging the code. This avoids having to make successor Issues for code changes related to the active Issue being worked.
 * Once all conversations are resolved and the code changes are acceptable, Approve the PR
 
 ### Pull request process: Complete
-After the Reviewer has approved the PR, make sure to **squash and merge**. This deletes the working branch and completes the PR.
+After the Reviewer has approved the PR, make sure to **squash and merge** and **delete the source branch**.
